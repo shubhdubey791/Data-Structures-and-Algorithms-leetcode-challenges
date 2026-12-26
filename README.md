@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0007-reverse-integer) |
 | [0263-ugly-number](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0268-missing-number) |
 | [0633-sum-of-square-numbers](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0633-sum-of-square-numbers) |
