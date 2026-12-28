@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0268-missing-number) |
 | [0633-sum-of-square-numbers](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0633-sum-of-square-numbers) |
+| [3894-traffic-signal-color](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -54,4 +55,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0268-missing-number) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
