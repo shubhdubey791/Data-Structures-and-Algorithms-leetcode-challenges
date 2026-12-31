@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0977-squares-of-a-sorted-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3131-find-the-integer-added-to-array-i](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/3131-find-the-integer-added-to-array-i) |
 ## Hash Table
 |  |
 | ------- |
