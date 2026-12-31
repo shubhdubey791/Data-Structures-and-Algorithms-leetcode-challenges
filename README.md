@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0977-squares-of-a-sorted-array) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/0633-sum-of-square-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1952-three-divisors](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/1952-three-divisors) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/2469-convert-the-temperature) |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/1952-three-divisors) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/2413-smallest-even-multiple) |
 ## Enumeration
 |  |
@@ -85,4 +88,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/1952-three-divisors) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/shubhdubey791/Data-Structures-and-Algorithms-leetcode-challenges/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
